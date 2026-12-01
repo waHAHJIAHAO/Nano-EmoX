@@ -14,7 +14,7 @@
 ⭐ If our project helps you, please give us a star on GitHub to support us!
 
 ## News
-[2026.08.06] We release model, code, dataset, paper of our new work "OneEmo"<a href="https://github.com/waHAHJIAHAO/OneEmo">. 
+[2026.08.06] We release model, code, dataset, paper of our new work ["OneEmo"](https://github.com/waHAHJIAHAO/OneEmo). 
 
 ## Todo
 
